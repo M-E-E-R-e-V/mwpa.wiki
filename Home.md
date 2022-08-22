@@ -5,6 +5,22 @@ Welcome to the mwpa wiki!
 
 ## Install with 'docker compose'
 
+Login to the system with ssh and create a working folder:
+
+`mkdir /opt/mwpa`
+
+`cd /opt/mwpa`
+
+create the 'docker-compose.yml' with nano
+
+`nano docker-compose.yml`
+
+Copy the content of the [docker-compose.yml](https://github.com/M-E-E-R-e-V/mwpa/blob/main/docker-compose.yml) from the repository into the file and adjust the settings.
+
+Now create the [config.json](https://github.com/M-E-E-R-e-V/mwpa/blob/main/config.json) file and set up the environment variables
+
+
+
 # for Devs:
 
 With these steps you can test your current developer version on your system. I created this scenario so that I can test/develop the mobile app. For this I started a container in a Proxmox and imported my image with Docker.
