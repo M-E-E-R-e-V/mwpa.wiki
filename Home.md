@@ -35,7 +35,7 @@ The server can now be reached under the IP of the system with the configured por
 ## First start
 After the first start, the database is created. A standard user is stored for this purpose, the password must be changed for this user:
 
-Username: `admin@nwpa.org`
+Username: `admin@mwpa.org`
 
 Password: `changeMyPassword`
 
