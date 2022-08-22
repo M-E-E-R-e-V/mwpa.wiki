@@ -20,4 +20,8 @@ After the process is done, export the image to a tar file:
 `docker save -o mwpa_1.0.tar mwpa/mwpa:1.0`
 
 ## 2. Upload image to dev-machine
+The file can now be uploaded via SSH with SCP:
+
+`scp -P 22 mwpa_1.0.tar user@<ip>:/opt/mwpa`
+
 ## 3. Install with 'docker compose'
