@@ -71,3 +71,20 @@ The file can now be uploaded via SSH with SCP:
 Now the image is imported into docker:
 
 `docker load -i mwpa_1.0.tar`
+
+## Connect to Database
+The MariaDB database is in a volume, so the image and the container can be exchanged at any time. MariaDB listen on 127.0.0.1:3306 use DBeaver with SSH connection and you can see or edit the database.
+
+## Start local
+Install by npm
+First clone and go to folder and install all package:
+
+`npm install`
+
+Start express server:
+
+`node dist/main.js --config=/opt/app/config.json`
+
+## Dev-Tools
+* [PhpStorm](https://www.jetbrains.com/phpstorm/)
+- [DBeaver](https://dbeaver.io/)
