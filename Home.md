@@ -45,6 +45,11 @@ Password: `changeMyPassword`
 It is important that the server is secured on the internet with HTTPS. I recommend a Let`s Encrypt certificate with Nginx Proxy.
 The effort of configuring Nginx can be saved with the [Nginx Proxy Manager](https://nginxproxymanager.com/)!
 
+## Import a Excel
+The following command imports the data from an Excel table into the database, the columns must be correct according to the importer class.
+
+`docker exec -it mwpa_server node /opt/app/dist/main.js --config=/opt/app/config.json --import=/opt/app/imports/myfile.xlsm`
+
 ***
 
 # for Devs:
