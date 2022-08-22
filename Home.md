@@ -19,7 +19,11 @@ Copy the content of the [docker-compose.yml](https://github.com/M-E-E-R-e-V/mwpa
 
 Now create the [config.json](https://github.com/M-E-E-R-e-V/mwpa/blob/main/config.json) file and set up the environment variables
 
+`nano config.json`
 
+Finally, we start the application as a service so that it always starts with the system:
+
+`docker compose up -d`
 
 # for Devs:
 
