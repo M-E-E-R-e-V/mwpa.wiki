@@ -88,3 +88,6 @@ Start express server:
 ## Dev-Tools
 * [PhpStorm](https://www.jetbrains.com/phpstorm/)
 - [DBeaver](https://dbeaver.io/)
+
+## Completely reset
+`docker-compose down -v --rmi all`
