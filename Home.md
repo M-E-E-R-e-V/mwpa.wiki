@@ -3,6 +3,7 @@ Welcome to the mwpa wiki!
 
 # for Admins:
 
+## Install with 'docker compose'
 
 # for Devs:
 
@@ -24,4 +25,6 @@ The file can now be uploaded via SSH with SCP:
 
 `scp -P 22 mwpa_1.0.tar user@<ip>:/opt/mwpa`
 
-## 3. Install with 'docker compose'
+Now the image is imported into docker:
+
+`docker load -i mwpa_1.0.tar`
