@@ -1,4 +1,7 @@
-Welcome to the mwpa wiki!
+**The MWPA Wiki should contain general questions for installation and configuration.**
+
+
+***
 
 
 # for Admins:
@@ -38,9 +41,11 @@ Password: `changeMyPassword`
 
 **Log in and change the password of the admin user first!**
 
-## HTTPS 
+## Https 
 It is important that the server is secured on the internet with HTTPS. I recommend a Let`s Encrypt certificate with Nginx Proxy.
 The effort of configuring Nginx can be saved with the [Nginx Proxy Manager](https://nginxproxymanager.com/)!
+
+***
 
 # for Devs:
 
