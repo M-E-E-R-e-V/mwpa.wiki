@@ -25,6 +25,23 @@ Finally, we start the application as a service so that it always starts with the
 
 `docker compose up -d`
 
+The server can now be reached under the IP of the system with the configured port from the docker-compose file (standard port 3000):
+
+`http://<ip>:3000/`
+
+## First start
+After the first start, the database is created. A standard user is stored for this purpose, the password must be changed for this user:
+
+Username: `admin@nwpa.org`
+
+Password: `changeMyPassword`
+
+**Log in and change the password of the admin user first!**
+
+## HTTPS 
+It is important that the server is secured on the internet with HTTPS. I recommend a Let`s Encrypt certificate with Nginx Proxy.
+The effort of configuring Nginx can be saved with the [Nginx Proxy Manager](https://nginxproxymanager.com/)!
+
 # for Devs:
 
 ## Own test system
